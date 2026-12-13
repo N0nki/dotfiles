@@ -49,6 +49,8 @@ echo "--- Common Tools ---"
 check_link ~/.config/ghostty/config ~/dotfiles/common/ghostty/config
 check_link ~/.config/ghostty/toggle-opacity.sh ~/dotfiles/common/ghostty/toggle-opacity.sh
 check_link ~/.config/wezterm/wezterm.lua ~/dotfiles/common/wezterm/wezterm.lua
+check_link ~/.config/rex/init.lua ~/dotfiles/common/rex/init.lua
+check_link ~/.config/rex/Iceberg.itermcolors ~/dotfiles/common/rex/Iceberg.itermcolors
 check_link ~/.config/starship.toml ~/dotfiles/common/starship/starship.toml
 check_link ~/.tmux.conf ~/dotfiles/common/tmux/.tmux.conf
 check_link ~/.config/tmux/tmux-nerd-font-window-name.yml ~/dotfiles/common/tmux/tmux-nerd-font-window-name.yml

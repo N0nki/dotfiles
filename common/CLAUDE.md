@@ -27,6 +27,9 @@ common/
 │   ├── setup_vim.sh        # Vim setup script
 │   ├── synbolic_links.sh   # Vim symlink creation
 │   └── CLAUDE.md           # Vim-specific documentation
+├── rex/                    # Rex terminal multiplexer
+│   ├── init.lua            # Key bindings and modes
+│   └── Iceberg.itermcolors # Iceberg palette for theme import
 ├── starship.toml           # starship prompt configuration
 ├── zellij.kdl              # zellij terminal multiplexer configuration
 ├── synbolic_link.sh        # setup script for symlinking configurations
@@ -90,6 +93,7 @@ sh ~/dotfiles/common/synbolic_link.sh
    - Creates `~/.gitconfig.local` if missing (user must edit)
 8. **Neovim**: Runs `~/dotfiles/common/nvim/setup_nvim.sh`
 9. **Vim**: Runs `~/dotfiles/common/vim/setup_vim.sh`
+10. **Rex** links `~/.config/rex/init.lua` and `~/.config/rex/Iceberg.itermcolors`. Import the palette in Settings → Themes on each device.
 
 ## Configuration Details
 

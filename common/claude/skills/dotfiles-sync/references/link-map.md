@@ -20,6 +20,8 @@ dotfiles リポジトリで管理しているシンボリックリンクの完�
 | `common/ghostty/config` | `~/.config/ghostty/config` | |
 | `common/ghostty/toggle-opacity.sh` | `~/.config/ghostty/toggle-opacity.sh` | |
 | `common/wezterm/wezterm.lua` | `~/.config/wezterm/wezterm.lua` | |
+| `common/rex/init.lua` | `~/.config/rex/init.lua` | |
+| `common/rex/Iceberg.itermcolors` | `~/.config/rex/Iceberg.itermcolors` | |
 | `common/starship/starship.toml` | `~/.config/starship.toml` | ディレクトリなし |
 | `common/tmux/.tmux.conf` | `~/.tmux.conf` | |
 | `common/tmux/tmux-nerd-font-window-name.yml` | `~/.config/tmux/tmux-nerd-font-window-name.yml` | |

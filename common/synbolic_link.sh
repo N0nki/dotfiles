@@ -11,6 +11,11 @@ ln -sf ~/dotfiles/common/ghostty/toggle-opacity.sh ~/.config/ghostty/toggle-opac
 mkdir ~/.config/wezterm
 ln -sf ~/dotfiles/common/wezterm/wezterm.lua ~/.config/wezterm/wezterm.lua
 
+# rex
+mkdir -p ~/.config/rex
+ln -sf ~/dotfiles/common/rex/init.lua ~/.config/rex/init.lua
+ln -sf ~/dotfiles/common/rex/Iceberg.itermcolors ~/.config/rex/Iceberg.itermcolors
+
 # starship
 ln -sf ~/dotfiles/common/starship/starship.toml ~/.config/starship.toml
 
